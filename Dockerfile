@@ -11,6 +11,7 @@ RUN curl -fsSL https://ollama.com/install.sh | sh
 
 # Переменная окружения
 ENV OLLAMA_HOST=0.0.0.0:11434
+ENV OLLAMA_KEEP_ALIVE=24h
 
 # Открываем порт
 EXPOSE 11434
